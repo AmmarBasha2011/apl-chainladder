@@ -1,0 +1,20 @@
+{
+  "name": "chainladder",
+  "package": "chainladder",
+  "version": "1.0.0",
+  "title": "مكتبة chainladder — مكتبة chainladder للغة APL للغة APL",
+  "description": "مكتبة chainladder للغة APL. كلمات عربية للغة APL تلف حزمة chainladder.",
+  "entry": "chainladder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chainladder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chainladder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chainladder"
+}
