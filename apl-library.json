@@ -3,7 +3,7 @@
  "package": "chainladder",
  "version": "1.0.0",
  "title": "مكتبة chainladder للغة APL",
- "description": "مكتبة chainladder للغة APL. كلمات عربية للغة APL تلف حزمة chainladder.",
+ "description": "حساب احتياطيات خسائر التأمين بأسماء عربية: تعديلات متوازي الأضلاع وتحويلاتها.",
  "entry": "chainladder_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
